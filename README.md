@@ -1,4 +1,4 @@
-# Simple Hangman
+# Hangman
 
 This was the first game I programmed without a step-by-step guide. I used my COMP 110 knowledge (especially from the Wordle exercise).
 
